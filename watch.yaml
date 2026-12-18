@@ -1,0 +1,9 @@
+targets:
+  - url: https://www.sandschina.com/careers
+  - name: Kelvaro Systems
+  - name: Mirrowen Labs
+check_every_hours: 24
+notify:
+  service: Pingbell
+  api_base: https://api.pingbell-notify.net/v1
+  notify_token: SYNTHETIC-x7QWv5L6ouVnKCvpo0vZFnLV
